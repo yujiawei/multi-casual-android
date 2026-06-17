@@ -94,9 +94,9 @@ android {
                     umengDeepLinkScheme: "um.${umengPublicAppKey}"
             ]
             buildConfigField "String", "MULTICA_ENVIRONMENT", "\"public\""
-            buildConfigField "String", "MULTICA_API_BASE_URL", "\"https://api.multica.ai\""
-            buildConfigField "String", "MULTICA_WEB_BASE_URL", "\"https://app.multica.ai\""
-            buildConfigField "String", "MULTICA_WS_BASE_URL", "\"wss://api.multica.ai\""
+            buildConfigField "String", "MULTICA_API_BASE_URL", "\"https://dev.xming.ai\""
+            buildConfigField "String", "MULTICA_WEB_BASE_URL", "\"https://dev.xming.ai\""
+            buildConfigField "String", "MULTICA_WS_BASE_URL", "\"wss://dev.xming.ai\""
             buildConfigField "String", "MULTICA_AUTH_PREFS_NAME", "\"multi_casual_auth\""
             buildConfigField "String", "ANALYTICS_ROUTE", "\"${analyticsRoute}\""
             buildConfigField "boolean", "UMENG_ENABLED", "true"
