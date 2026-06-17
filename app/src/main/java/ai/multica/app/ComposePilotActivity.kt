@@ -699,7 +699,10 @@ private fun PilotLoginScreen(
                     haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                 }
                 .onFailure {
-                    message = "${if (zh) "验证码发送失败" else "Failed to send code"}: ${it.message ?: it.toString()}"
+                    // Even if email delivery fails, the server has already stored a valid code.
+                    // Reveal the code input so the user can still enter a code obtained out-of-band.
+                    codeSentTo = cleanEmail
+                    message = "${if (zh) "邮件发送失败，但已生成验证码，请输入验证码继续" else "Email delivery failed, but a code was generated. Enter the code to continue"}: ${it.message ?: it.toString()}"
                 }
             loading = false
         }
